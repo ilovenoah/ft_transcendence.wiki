@@ -1,0 +1,26 @@
+http://localhost:8888
+にアクセスします
+
+user:admin@example.com
+pass:admin
+でログインします
+
+初期状態では何もできません
+「新しいサーバを追加」します
+名前： django
+
+接続タブで
+host名: postgres4242
+管理データベース: pgdatabase
+user: pguser
+pass: pgpassword
+パスワードを保存をON
+
+で接続データベースが出来上がります
+あとは、中身を見れます
+この操作は初回だけやればvolumeに保存される（はず）なので、
+次回からは不要
+
+
+
+で、保存
