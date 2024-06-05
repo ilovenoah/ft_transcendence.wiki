@@ -1,5 +1,5 @@
 ⦿Major module: Use a Framework as backend.
-　→開発中
+ →開発中
 ◉Minor module: Use a front-end framework or toolkit.
  →開発予定未着手
 ◉Minor module: Use a database for the backend and more.
@@ -32,4 +32,7 @@
 ⦿Major module: Designing the Backend as Microservices.
  →未定
 ⦿Major module: Implementing a remote authentication.
+ →未定
+⦿Major module: Enabling Pong Gameplay via CLI against Web Users with API
+Integration.
  →未定
