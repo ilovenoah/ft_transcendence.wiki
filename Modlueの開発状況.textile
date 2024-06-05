@@ -20,15 +20,15 @@
  →開発中
 ⦿Major module: Implementing Advanced 3D Techniques
  →開発中
-⦿Major module: Designing the Backend as Microservices.
+⦿Major module: Introduce an AI Opponent.
  →開発予定未着手
-⦿Major module: Implement Two-Factor Authentication (2FA) and JWT.
+◉Minor module: Game Customization Options.
  →開発予定未着手
 ----------------------
 ここまでで10Major
-
-◉Minor module: Game Customization Options.
-→未定
+⦿Major module: Implement Two-Factor Authentication (2FA) and JWT.
+ →未定
+⦿Major module: Designing the Backend as Microservices.
+ →未定
 ⦿Major module: Implementing a remote authentication.
-→未定
-
+ →未定
