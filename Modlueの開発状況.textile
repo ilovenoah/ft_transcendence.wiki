@@ -25,7 +25,8 @@
 ◉Minor module: Game Customization Options.
  →開発予定未着手
 ----------------------
-ここまでで10Major
+ここまででMajor 9.5
+
 ⦿Major module: Implement Two-Factor Authentication (2FA) and JWT.
  →未定
 ⦿Major module: Designing the Backend as Microservices.
