@@ -14,21 +14,19 @@
  →開発中
 ◉Minor module: Use a front-end framework or toolkit.
  →開発予定未着手
-◉Minor module: Support on all devices.
- →開発予定未着手
 ◉Minor module: Expanding Browser Compatibility.
  →開発予定未着手
 ◉Minor module: Multiple language supports.
+ →開発予定未着手
+⦿Major module: Multiplayers (more than 2 in the same game).
  →開発予定未着手
 ⦿Major module: Introduce an AI Opponent.
  →開発予定未着手
 ◉Minor module: Game Customization Options.
  →開発予定未着手
 ----------------------
-ここまででMajor 9.5
+ここまででMajor 10.0
 
-⦿Major module: Multiplayers (more than 2 in the same game).
- →未定
 ⦿Major module: Store the score of a tournament in the Blockchain.
  →未定 一番かんたんらしい
 ⦿Major module: Implement Two-Factor Authentication (2FA) and JWT.
@@ -39,3 +37,5 @@
  →未定
 ⦿Major module: Enabling Pong Gameplay via CLI against Web Users with API Integration.
  →未定
+◉Minor module: Support on all devices.
+ →難しいらしい
