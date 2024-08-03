@@ -1,25 +1,25 @@
 ⦿Major module: Use a Framework as backend.
- →開発中
+ →完了（順次更新）
 ◉Minor module: Use a database for the backend and more.
- →開発中
+ →完了（順次更新）
 ◉Minor module: Server-Side Rendering (SSR) Integration.
- →開発中
+ →完了（順次更新）
 ⦿Major module: Standard user management, authentication, users across tournaments.
- →開発中
+ →完了（順次更新）
 ⦿Major module: Remote players
  →開発中
 ⦿Major module: Replacing Basic Pong with Server-Side Pong and Implementing an API.
  →開発中
 ⦿Major module: Implementing Advanced 3D Techniques
- →開発中
+ →完了（順次更新）
 ◉Minor module: Use a front-end framework or toolkit.
- →開発予定未着手
+ →完了（順次更新）
 ◉Minor module: Expanding Browser Compatibility.
  →開発予定未着手
 ◉Minor module: Multiple language supports.
- →開発予定未着手
+ →開発中
 ⦿Major module: Multiplayers (more than 2 in the same game).
- →開発予定未着手
+ →開発中
 ⦿Major module: Introduce an AI Opponent.
  →開発予定未着手
 ◉Minor module: Game Customization Options.
