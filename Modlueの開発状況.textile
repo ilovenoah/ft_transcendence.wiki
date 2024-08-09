@@ -7,19 +7,19 @@
 ⦿Major module: Standard user management, authentication, users across tournaments.
  →完了（順次更新）
 ⦿Major module: Remote players
- →開発中
+ →完了（順次更新）
 ⦿Major module: Replacing Basic Pong with Server-Side Pong and Implementing an API.
- →開発中
+ →完了（順次更新）
 ⦿Major module: Implementing Advanced 3D Techniques
  →完了（順次更新）
 ◉Minor module: Use a front-end framework or toolkit.
  →完了（順次更新）
 ◉Minor module: Expanding Browser Compatibility.
- →開発中
+ →完了（順次更新）
 ◉Minor module: Multiple language supports.
- →開発中
+ →完了（順次更新）
 ⦿Major module: Multiplayers (more than 2 in the same game).
- →開発中
+ →完了（順次更新）
 ⦿Major module: Introduce an AI Opponent.
  →開発中
 ◉Minor module: Game Customization Options.
