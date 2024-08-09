@@ -15,15 +15,15 @@
 ◉Minor module: Use a front-end framework or toolkit.
  →完了（順次更新）
 ◉Minor module: Expanding Browser Compatibility.
- →開発予定未着手
+ →開発中
 ◉Minor module: Multiple language supports.
  →開発中
 ⦿Major module: Multiplayers (more than 2 in the same game).
  →開発中
 ⦿Major module: Introduce an AI Opponent.
- →開発予定未着手
+ →開発中
 ◉Minor module: Game Customization Options.
- →開発予定未着手
+ →開発中
 ----------------------
 ここまででMajor 10.0
 
