@@ -21,9 +21,9 @@
 ⦿Major module: Multiplayers (more than 2 in the same game).
  →完了（順次更新）
 ⦿Major module: Introduce an AI Opponent.
- →開発中
+ →完了（順次更新）
 ◉Minor module: Game Customization Options.
- →開発中
+ →完了（順次更新）
 ----------------------
 ここまででMajor 10.0
 
