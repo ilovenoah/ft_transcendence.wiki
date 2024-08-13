@@ -24,3 +24,10 @@ pass: pgpassword
 
 
 で、保存
+
+
+左ペインからDatabases→pgdatabase→Schema→Public→Tables
+から、操作したいtable名を選択、右クリックで、View/Edit Data→All Rows
+で、Tableが表示される
+
+Tableのなかのデータを操作したら、Saveするとデータが更新される
